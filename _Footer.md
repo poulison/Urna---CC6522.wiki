@@ -1,0 +1,12 @@
+## PROJETO 1 - Modelagem de Sistemas Orientados a Objetos
+
+
+Nome|RA:
+
+Eric Song Watanabe|22.125.086-3
+
+Paulo Andre O. Hirata|22.125.072-3
+
+Victor Pimentel Lario|22.125.064-0
+
+Victor Merker Binda|22.125.075-6
