@@ -8,9 +8,8 @@ ATORES:  Eleitor, candidato, admnistrador
 - UC02: Cadastrar Eleitor
 - UC03: Identificar Eleitor
 - UC04: Validar eleitores
-- UC05: Autenticar administrador
-- UC06: Votar Candidato
-- UC07: Gerar relatórios
+- UC05: Votar Candidato
+- UC06: Gerar relatórios
 
 | Identificação | UC01 - Cadastrar Candidato |
 | :---: | :--- |
@@ -52,17 +51,7 @@ ATORES:  Eleitor, candidato, admnistrador
 | Fluxo Alternativo |  |
 | Fluxo Exceção | 1. O sistema verifica o histórico do eleitor./ 2. É apresentado que o eleitor votou na eleição do turno presente./ 3. O sistema não permite a opção de voto ao eleitor.
 
-| Identificação | UC05 - Autenticar administrador |
-| :---: | :--- |
-| Função | O administrador se autententifica para poder acessar o sistema |
-| Atores  | Administrador  |
-| Pré-condição | Administrador possuir um login e senha válidos cadastrados no sistema. |
-| Pós-condição  | Administrador recebe o acesso |
-| Fluxo principal  | 1. Administrador acessa a página de login do sistema./ 2. Administrador informa suas credenciais e senha./ 3. O sistema valida as credenciais e concede o acesso ao sistema. |
-| Fluxo Alternativo | 1. Administrador esquece a senha./ 2. Clica na opção “Esqueci minha senha”./ 3. O Sistema envia instruções de recuperação de senha por e-mail./ 4. O administrador acessa o sistema. |
-| Fluxo Exceção | 1. Administrador informa login ou senha incorretos./ 2. Sistema exibe mensagem de erro./ 3. Após 3 tentativas falhas, o sistema bloqueia temporariamente o acesso.
-
-| Identificação | UC06 - Votar Candidato |
+| Identificação | UC05 - Votar Candidato |
 | :---: | :--- |
 | Função | O eleitor vota no candidato a sua escolha. |
 | Atores  | Eleitor, Candidato  |
@@ -72,7 +61,7 @@ ATORES:  Eleitor, candidato, admnistrador
 | Fluxo Alternativo |  |
 | Fluxo Exceção | 1. Eleitor se dirige a urna./ 2. Eleitor vota em um número de candidato que não existe./ 3. O sistema não registra o voto e reinicia para o eleitor votar novamente.
 
-| Identificação | UC07 - Gerar relatórios |
+| Identificação | UC06- Gerar relatórios |
 | :---: | :--- |
 | Função | O administrador consegue gerar relatórios sobre os dados das urnas. |
 | Atores  | Administrador  |
@@ -84,4 +73,4 @@ ATORES:  Eleitor, candidato, admnistrador
 
 ### Diagrama de caso de uso
 
-<img width="455" height="599" alt="image" src="https://github.com/user-attachments/assets/da7a2079-882f-4776-a166-c689dfd64ec9" />
+<img width="653" height="792" alt="USos2 drawio" src="https://github.com/user-attachments/assets/069423c5-88f2-477a-8f16-df8e38ede7ac" />
