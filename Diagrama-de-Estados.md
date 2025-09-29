@@ -1,4 +1,4 @@
-## Diagrama de estado do candidato :
+## Diagrama de estados do candidato :
 ![CadastroCandidato](https://github.com/user-attachments/assets/d6b62c42-48fc-4183-a40c-7e42314a1995)
 
 
