@@ -1,5 +1,10 @@
-- <img width="357" height="445" alt="image" src="https://github.com/user-attachments/assets/89f1f2b8-4efc-43e4-b9ce-775b4f5ac180" />
+## Diagrama de sequencia do voto : 
+![SEquencia candid](https://github.com/user-attachments/assets/c8ba4b33-e331-421a-9af0-24d12aae5049)
 
-- <img width="357" height="445" alt="image" src="https://github.com/user-attachments/assets/c5c28100-74e8-4f97-a752-c3e8dd9f128d" />
 
-- <img width="357" height="445" alt="image" src="https://github.com/user-attachments/assets/cc914d1c-6cb9-4a1c-9b3a-57129f5d679a" />
+## Diagrama de sequencia do relatório : 
+![Sequencia gerar](https://github.com/user-attachments/assets/0b6e4e17-9b5a-440e-8c3f-11bbf9046c97)
+
+
+## Diagrama de sequencia do cadastro : 
+![sequencia 3](https://github.com/user-attachments/assets/f215a784-01ee-4f4b-a698-78cd2c2918e7)
