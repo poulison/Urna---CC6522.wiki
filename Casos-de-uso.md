@@ -73,4 +73,4 @@ ATORES:  Eleitor, candidato, admnistrador
 
 ### Diagrama de caso de uso
 
-<img width="653" height="792" alt="USos2 drawio" src="https://github.com/user-attachments/assets/069423c5-88f2-477a-8f16-df8e38ede7ac" />
+<img width="635" height="701" alt="USOS2" src="https://github.com/user-attachments/assets/98ab93fc-34f6-4cb5-820d-6a4d17729792" />
