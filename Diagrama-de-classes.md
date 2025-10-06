@@ -1,3 +1,3 @@
 ### Diagrama de classes
 
-![Diagrama de classes](https://github.com/user-attachments/assets/2dbb65ed-7d57-471d-955b-94c3df7f715c)
+![Diagrama de classes2](https://github.com/user-attachments/assets/64092201-d64b-4801-a365-be743fff0677)
